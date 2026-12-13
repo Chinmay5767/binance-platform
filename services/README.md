@@ -1,0 +1,1 @@
+Binance auth microservice
